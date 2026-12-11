@@ -1,4 +1,4 @@
-FROM golang:1-alpine@sha256:b7ee04e6ed0f36eb63b02493d9226407e8f8177d93bbbdc669ef8bc739cca7b9 as builder
+FROM golang:1-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 as builder
 
 RUN apk --no-cache --no-progress add git ca-certificates tzdata make \
     && update-ca-certificates \
